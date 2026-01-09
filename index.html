@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital de Alta Resolución Roquetas de Mar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div id="logo">HAR Roquetas</div>
+    <nav>
+        <div id="menu-toggle">&#9776;</div> <!-- icono hamburguesa para hacerlo responsive en móviles (no es obligatorio pero lo veo como buena práctica en un proyecto) -->
+        <ul id="menu">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#horario">Horario</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Sección inicio -->
+    <section id="inicio">
+        <h1>Inicio</h1>
+
+        <img src="img/banner.png" alt="Hospital Roquetas" class="banner">
+
+        <ul id="lista-servicios">
+            <li>Atención primaria</li>
+            <li>Pediatría</li>
+            <li>Urgencias</li>
+            <li>Consultas especializadas</li>
+            <li>Cirugía programada</li>
+        </ul>
+    </section>
+
+    <!-- Sección servicios -->
+    <section id="servicios">
+        <h2>Servicios</h2>
+        <div class="galeria-servicios">
+            <div class="servicio">
+                <img src="img/atencion_primaria.jpg" alt="Atención primaria">
+                <p>Atención primaria</p>
+            </div>
+            <div class="servicio">
+                <img src="img/pediatria.jpg" alt="Pediatría">
+                <p>Pediatría</p>
+            </div>
+            <div class="servicio">
+                <img src="img/urgencias.jpg" alt="Urgencias">
+                <p>Urgencias</p>
+            </div>
+            <div class="servicio">
+                <img src="img/cirugia.jpg" alt="Cirugía programada">
+                <p>Cirugía programada</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección horarios -->
+    <section id="horario">
+        <h2>Horario de atención al público</h2>
+        <table class="tabla-horario">
+            <caption>Horario de atención del hospital</caption>
+            <thead>
+                <tr>
+                    <th>Servicio</th>
+                    <th>Lunes a Viernes</th>
+                    <th>Sábados</th>
+                    <th>Domingos y Festivos</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2">Atención primaria</td>
+                    <td>8:00 - 15:00</td>
+                    <td>9:00 - 13:00</td>
+                    <td rowspan="3">Cerrado</td>
+                </tr>
+                <tr>
+                    <td>16:00 - 20:00</td>
+                    <td>---</td>
+                </tr>
+                <tr>
+                    <td>Urgencias</td>
+                    <td colspan="2">24 horas</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Sección contacto -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form id="form-contacto">
+            <label for="nombre">Nombre y apellidos:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" required>
+
+            <label for="motivo">Motivo de la consulta:</label>
+            <select id="motivo" name="motivo">
+                <option value="atencion">Atención primaria</option>
+                <option value="pediatria">Pediatría</option>
+                <option value="consultas_especializadas">Consultas especializadas</option>
+                <option value="urgencias">Urgencias</option>
+                <option value="cirugia">Cirugía programada</option>
+            </select>
+
+            <label for="comentarios">Comentarios:</label>
+            <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+
+            <p>Preferencia de contacto:</p>
+            <label><input type="radio" name="contacto_pref" value="email" checked> email</label>
+            <label><input type="radio" name="contacto_pref" value="telefono"> teléfono</label>
+
+            <label for="fecha">Fecha de la cita:</label>
+            <input type="date" id="fecha" name="fecha">
+
+            <label for="hora">Hora de la cita:</label>
+            <input type="time" id="hora" name="hora">
+
+            <label><input type="checkbox" name="privacidad"> Acepto la política de privacidad</label>
+            <label><input type="checkbox" name="promociones"> Deseo recibir noticias y promociones</label>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+</main>
+<!-- Footer con las capturas pedidas para la tarea e información -->
+<footer>
+    <p>Hospital de Alta Resolución Roquetas de Mar</p>
+    <p>María Victoria Romero Ruíz-Mateos – LMSGI – Curso 2025/26</p>
+    <hr>
+    <div id="validaciones">
+        <a href="img/validacion_rss.png" target="_blank"><img src="img/validacion_rss.png" alt="Validación RSS" width="40"></a>
+        <a href="img/validacion_html.png" target="_blank"><img src="img/validacion_html.png" alt="Validación HTML" width="40"></a>
+        <a href="img/validacion_css.png" target="_blank"><img src="img/validacion_css.png" alt="Validación CSS" width="40"></a>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
